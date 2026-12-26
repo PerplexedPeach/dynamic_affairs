@@ -4,7 +4,7 @@
 		difficulty ai
 	}
 	
-	default = normal_difficulty
+	default = dom_normal_difficulty
 
 	dom_very_easy_difficulty = { }
 
@@ -23,7 +23,7 @@ partner_stamina_difficulty = {
 		difficulty ai
 	}
 	
-	default = normal_difficulty
+	default = stam_normal_difficulty
 
 	stam_very_easy_difficulty = { }
 

@@ -52,6 +52,6 @@ wearing_skimpy_plate = {
 	prowess = 4
 	diplomacy = 2
 	martial = -2
-	seduce_scheme_power_add = 10
+	seduce_scheme_phase_duration_add = -8
 	ai_boldness = 10
 }
