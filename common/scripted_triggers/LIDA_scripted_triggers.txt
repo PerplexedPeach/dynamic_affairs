@@ -4,7 +4,7 @@ any_affair_candidate_trigger = {
 		liege = { 
 			$TRIGGER$ = yes
 		}
-		cp:councillor_court_chaplain = { 
+		cp:councillor_court_chaplain ?= { 
 			$TRIGGER$ = yes
 		}
 		trigger_if = {
@@ -89,7 +89,7 @@ you_dom_them_strongly_they_have_collar_no_harness = {
 
 
 has_money_to_start_affair = {
-	gold >= root.standard_activity_cost
+	gold >= root.start_affair_cost
 	can_start_affair = yes
 }
 

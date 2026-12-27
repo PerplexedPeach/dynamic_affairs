@@ -24,7 +24,7 @@
             is_imprisoned = no
             is_attracted_to_gender_of = scope:recipient
             is_commanding_army = no
-            is_busy_in_events_unlocalised = no
+            is_available = yes
         }
         scope:recipient = {
             OR = {
@@ -40,7 +40,7 @@
             is_adult = yes
             fertility > 0
             is_commanding_army = no
-            is_busy_in_events_unlocalised = no
+            is_available = yes
             NOT = {
             #is_close_family_of = scope:actor
             }
@@ -300,12 +300,7 @@
         modifier = { # Virgin
             desc = engage_affair_virgin
             scope:recipient = {
-                AND = {
-                    probably_virgin = yes
-                    NOT = {
-                        has_character_flag = not_virgin
-                    }
-                }
+                probably_virgin = yes
             }
             add = -20
         }

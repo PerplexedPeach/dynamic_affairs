@@ -4,7 +4,6 @@
         reference = "gfx/interface/illustrations/decisions/start_affair.dds"
     }
 
-	major = no
 	# player only decision
 	ai_check_interval = 0
 	ai_will_do = {

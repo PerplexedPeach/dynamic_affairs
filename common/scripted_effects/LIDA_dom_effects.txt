@@ -580,57 +580,57 @@ calculate_dom_success_effect = {
                         add = -50
                     }
                 }
-                else_if = {
-                    limit = {
-                        has_trait = ambitious
+            }
+            else_if = {
+                limit = {
+                    has_trait = ambitious
+                }
+                # you are ambitious and wants their titles (doubled bonus to counter title penalty)
+                add = {
+                    if = {
+                        limit = {
+                            tier_difference = {
+                                target = scope:affairs_partner
+                                value = -1
+                            }
+                        }
+                        add = 10
                     }
-                    # you are ambitious and wants their titles (doubled bonus to counter title penalty)
-                    add = {
-                        if = {
-                            limit = {
-                                tier_difference = {
-                                    target = scope:affairs_partner
-                                    value = -1
-                                }
+                    else_if = {
+                        limit = {
+                            tier_difference = {
+                                target = scope:affairs_partner
+                                value = -2
                             }
-                            add = 10
                         }
-                        else_if = {
-                            limit = {
-                                tier_difference = {
-                                    target = scope:affairs_partner
-                                    value = -2
-                                }
+                        add = 20
+                    }
+                    else_if = {
+                        limit = {
+                            tier_difference = {
+                                target = scope:affairs_partner
+                                value = -3
                             }
-                            add = 20
                         }
-                        else_if = {
-                            limit = {
-                                tier_difference = {
-                                    target = scope:affairs_partner
-                                    value = -3
-                                }
+                        add = 30
+                    }
+                    else_if = {
+                        limit = {
+                            tier_difference = {
+                                target = scope:affairs_partner
+                                value = -4
                             }
-                            add = 30
                         }
-                        else_if = {
-                            limit = {
-                                tier_difference = {
-                                    target = scope:affairs_partner
-                                    value = -4
-                                }
+                        add = 40
+                    }
+                    else_if = {
+                        limit = {
+                            tier_difference = {
+                                target = scope:affairs_partner
+                                value <= -5
                             }
-                            add = 40
                         }
-                        else_if = {
-                            limit = {
-                                tier_difference = {
-                                    target = scope:affairs_partner
-                                    value <= -5
-                                }
-                            }
-                            add = 50
-                        }
+                        add = 50
                     }
                 }
             }
