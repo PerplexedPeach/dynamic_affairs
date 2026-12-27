@@ -4,7 +4,7 @@ any_affair_candidate_trigger = {
 		liege = { 
 			$TRIGGER$ = yes
 		}
-		cp:councillor_court_chaplain = { 
+		cp:councillor_court_chaplain ?= { 
 			$TRIGGER$ = yes
 		}
 		trigger_if = {
