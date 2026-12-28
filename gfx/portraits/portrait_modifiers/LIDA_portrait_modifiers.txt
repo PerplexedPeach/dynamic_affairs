@@ -31,6 +31,12 @@ lida_body = {
                 template = sub_harness
 				value = 0
 			}
+			accessory = {
+				mode = add
+				gene = cloaks
+				template = no_cloak
+				value = 0
+			}
 		}
 		# outfit_tags = { no_clothes }
 		ignore_outfit_tags = yes
@@ -40,10 +46,6 @@ lida_body = {
 				add = 500
 				exists = this
 				has_character_modifier = wearing_sub_harness
-				OR = {
-					should_be_naked_trigger = yes
-					should_be_topless_portrait_trigger = yes
-				}
 			}	
 		}
 	}
